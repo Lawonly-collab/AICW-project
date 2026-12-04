@@ -66,9 +66,8 @@ DB_PATH = "safeface.db"
 # ----------------------------------------------------------------------
 # STEP 1: DEEPFAKE DETECTION (forensic heuristics + optional ML model)
 # ----------------------------------------------------------------------
-_face_cascade = cv2.CascadeClassifier(
-    cv2.data.haarcascades + "haarcascade_frontalface_default.xml"
-)
+_face_cascade = cv2.CascadeClassifier ("haarcascade_frontalface_default.xml")
+
 
 
 def ela_score(img: Image.Image, quality: int = 90) -> float:
